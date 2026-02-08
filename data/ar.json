@@ -2,172 +2,182 @@
   "meta": {
     "titulo_historia": "تحليل لغوي",
     "autor": "Usuario",
-    "fecha": "2026-02-01"
+    "fecha": "2026-02-08"
   },
   "titulo": "تحليل لغوي",
   "conectores_logicos": [
     {
-      "termino": "لذلك",
-      "explicacion": "أداة ربط تدل على النتيجة أو العاقبة.",
-      "ejemplo": "كان الإنكا يعتقدون أن الشمس تمنح الحياة... لذلك، كان معبد الشمس يحتوي على الكثير من الذهب."
+      "termino": "عشان كده",
+      "explicacion": "رابط سبب ونتيجة؛ بيقدم نتيجة حاجة اتعملت ذكرها قبل كده.",
+      "ejemplo": "الإنكا كانوا بيفكّروا إن الشمس بتدي الحياة للنباتات والناس. عشان كده، معبد الشمس كان فيه دهب كتير."
     },
     {
-      "termino": "أيضاً",
-      "explicacion": "أداة ربط تدل على الإضافة أو جمع المعلومات.",
-      "ejemplo": "هناك سياح من دول كثيرة... أيضاً هناك أشخاص محليون."
+      "termino": "كمان",
+      "explicacion": "رابط إضافة؛ بيضيف معلومات متشابهة أو مكملة.",
+      "ejemplo": "في سياح من بلاد كتيرة: اليابان، الصين، أمريكا وفرنسا. كمان في ناس محليين."
     },
     {
       "termino": "على سبيل المثال",
-      "explicacion": "أداة ربط تقدم مثالاً لتوضيح فكرة.",
-      "ejemplo": "أحب تعلم كلمات جديدة. على سبيل المثال، أتعلم كلمة 'باتشاماما'."
+      "explicacion": "رابط بيقدم مثال علشان يوضّح فكرة.",
+      "ejemplo": "بحب أتعلّم كلمات جديدة. على سبيل المثال، بتعلّم كلمة 'باشاماما'."
     },
     {
-      "termino": "الآن",
-      "explicacion": "أداة ربط زمنية تشير إلى تغيير في الزمن أو الفعل.",
-      "ejemplo": "الآن، أدخل إلى المتحف."
+      "termino": "دلوقتي",
+      "explicacion": "رابط زمني؛ بيُشير لتغيير في الوقت أو فعل حالي.",
+      "ejemplo": "دلوقتي، بدخل المتحف."
     },
     {
-      "termino": "حان وقت",
-      "explicacion": "تعبير يشير إلى أن الوقت المناسب قد حان لفعل شيء ما.",
-      "ejemplo": "حان وقت الأكل."
+      "termino": "النهارده",
+      "explicacion": "رابط زمني؛ بيتكلم عن يوم الحاضر.",
+      "ejemplo": "النهارده الجو مثالي."
     }
   ],
   "verbos": [
     {
-      "termino": "يُشِعّ",
-      "explicacion": "فعل يدل على إصدار ضوء ذاتي أو منعكس.",
-      "ejemplo": "الشمس تُشِعّ كثيراً والسماء زرقاء."
+      "termino": "هو/هي",
+      "explicacion": "فعل 'يكون'؛ بيتستخدم علشان يُعرّف أو يوصف صفات دائمة أو أساسية.",
+      "ejemplo": "كوسكو مدينة قديمة جدًا وجميلة جدًا."
     },
     {
-      "termino": "يَمْشِي",
-      "explicacion": "فعل يصف فعل السير أو التحرك على الأقدام.",
-      "ejemplo": "أنا أمشي في شوارع الحجر."
+      "termino": "بمشي",
+      "explicacion": "فعل 'يمشي'؛ بيُشير لفعل التحرّك على الأقدام.",
+      "ejemplo": "أنا بمشي في شوارع الحجر."
     },
     {
-      "termino": "يَزْرَع",
-      "explicacion": "فعل يعني العمل على الأرض لإنتاج الغذاء.",
-      "ejemplo": "كانوا يزرعون البطاطس والذرة في مصاطب حجرية."
+      "termino": "بلمس",
+      "explicacion": "فعل 'يلمس'؛ معناه وضع الإيد على حاجة علشان تحسّ بملمسها.",
+      "ejemplo": "أنا بلمس حجرة بإيدي."
     },
     {
-      "termino": "يَبْنِي",
-      "explicacion": "فعل يعني تشييد أو صنع شيء ما.",
-      "ejemplo": "بنوا طرقاً طويلة جداً في الجبال."
+      "termino": "بدور على",
+      "explicacion": "فعل 'يبحث'؛ بيُشير لفعل محاولة إيجاد حاجة.",
+      "ejemplo": "أنا بدور على مبنى مشهور جدًا."
     },
     {
-      "termino": "يَعْتَني بِ",
-      "explicacion": "فعل يعني حماية شيء ما أو الاهتمام به أو بشخص ما.",
-      "ejemplo": "يجب أن نعتني بالطبيعة والجبال."
+      "termino": "بتعلّم",
+      "explicacion": "فعل 'يتعلّم'؛ معناه يكتسب معرفة أو مهارة.",
+      "ejemplo": "بتعلّم إن الإنكا كانوا مهندسين ممتازين."
     }
   ],
   "adjetivos": [
     {
-      "termino": "قَديم",
-      "explicacion": "صفة تصف شيئاً له عمر طويل أو ينتمي إلى الماضي.",
-      "ejemplo": "هذه مدينة قديمة جداً."
+      "termino": "قديمة",
+      "explicacion": "صفة بتوصف حاجة موجودة من زمان طويل.",
+      "ejemplo": "دي مدينة قديمة جدًا."
     },
     {
-      "termino": "ناعِم",
-      "explicacion": "صفة تصف سطحاً أملساً وخالياً من الخشونة.",
-      "ejemplo": "إنها باردة، لكنها ناعمة جداً."
+      "termino": "جميلة",
+      "explicacion": "صفة بتوصف حاجة حلوة في الشكل، أوي.",
+      "ejemplo": "كوسكو مدينة جميلة جدًا."
     },
     {
-      "termino": "مُقَدَّس",
-      "explicacion": "صفة تصف شيئاً جديراً بالتقديس أو الاحترام الديني.",
-      "ejemplo": "بالنسبة للناس هنا، الأرض مقدسة."
+      "termino": "كبيرة",
+      "explicacion": "صفة بتُشير لحجم أو مساحة كبيرة.",
+      "ejemplo": "إمبراطورية الإنكا كانت كبيرة جدًا."
     },
     {
-      "termino": "مُمْتاز",
-      "explicacion": "صفة تشير إلى جودة عالية جداً أو متفوقة.",
-      "ejemplo": "أتعلم أن الإنكا كانوا مهندسين ممتازين."
+      "termino": "مثالي",
+      "explicacion": "صفة معناها إن الحاجة مافيهاش عيوب، مثالية.",
+      "ejemplo": "النهارده الجو مثالي."
     },
     {
-      "termino": "سِحْرِيّ",
-      "explicacion": "صفة تصف شيئاً له سحر أو قوة خاصة.",
-      "ejemplo": "كوسكو مدينة سحرية."
+      "termino": "أزرق",
+      "explicacion": "صفة بتوصف لون السما أو البحر.",
+      "ejemplo": "السماء لونها أزرق."
+    },
+    {
+      "termino": "عالية",
+      "explicacion": "صفة بتوصف حاجة ليها ارتفاع كبير.",
+      "ejemplo": "الحوائط عالية جدًا وقوية."
     }
   ],
   "sustantivos_clave": [
     {
-      "termino": "عاصِمة",
-      "explicacion": "اسم يدل على المدينة الرئيسية لدولة أو إمبراطورية.",
-      "ejemplo": "كان هذا المكان عاصمة إمبراطورية الإنكا."
+      "termino": "كوسكو",
+      "explicacion": "اسم علم؛ اسم المدينة في بيرو اللي كانت عاصمة إمبراطورية الإنكا.",
+      "ejemplo": "أنا في كوسكو، بيرو."
     },
     {
-      "termino": "إمْبِراطورِيَّة",
-      "explicacion": "اسم يدل على مجموعة من الأراضي يحكمها إمبراطور.",
-      "ejemplo": "كانت إمبراطورية الإنكا كبيرة جداً."
+      "termino": "إمبراطورية الإنكا",
+      "explicacion": "اسم؛ حضارة ما قبل كولومبوس امتدّت في منطقة الأنديز.",
+      "ejemplo": "المنطقة دي كانت عاصمة إمبراطورية الإنكا."
     },
     {
-      "termino": "مَعْبَد",
-      "explicacion": "اسم يدل على مبنى مخصص للعبادة الدينية.",
-      "ejemplo": "في الماضي، كان هذا المكان معبد الشمس."
+      "termino": "كوريكانتشا",
+      "explicacion": "اسم علم؛ معبد إنكا مخصّص للشمس، موجود في كوسكو.",
+      "ejemplo": "المبنى اسمه كوريكانتشا."
     },
     {
-      "termino": "مُهَنْدِسُون",
-      "explicacion": "اسم يدل على محترفين يطبقون المعارف العلمية والتقنية.",
-      "ejemplo": "كان الإنكا مهندسين ممتازين."
+      "termino": "ماتشو بيتشو",
+      "explicacion": "اسم علم؛ مدينة إنكا قديمة في الجبال، دلوقتي موقع أثري مشهور.",
+      "ejemplo": "قريب من كوسكو في ماتشو بيتشو."
     },
     {
-      "termino": "مَصاطِب",
-      "explicacion": "اسم يدل على منصات مسطحة مبنية على منحدر للزراعة.",
-      "ejemplo": "كانوا يزرعون... في مصاطب حجرية."
+      "termino": "ألبكة",
+      "explicacion": "اسم؛ حيوان أنديني شبه اللاما، قيمته في صوفه.",
+      "ejemplo": "الألبكة حيوان موجود كتير في الجبال."
+    },
+    {
+      "termino": "باشاماما",
+      "explicacion": "اسم؛ مفهوم أنديني معناه 'الأم الأرض'، بيتعبد على إنه إلهة.",
+      "ejemplo": "بتعلّم كلمة 'باشاماما'. معناها 'الأم الأرض'."
     }
   ],
   "expresiones_idiomaticas": [
     {
-      "termino": "بَيْنَ السَّحاب",
-      "explicacion": "تعبير يعني على ارتفاع كبير، قريب من السحاب. في هذا السياق، يصف موقع ماتشو بيتشو.",
-      "ejemplo": "إنها مدينة بين السحاب."
+      "termino": "يدّي الحياة لـ",
+      "explicacion": "تعبير معناه يمنح حيوية أو وجود لحاجة.",
+      "ejemplo": "الإنكا كانوا بيفكّروا إن الشمس بتدي الحياة للنباتات والناس."
     },
     {
-      "termino": "يَجُوع",
-      "explicacion": "تعبير اصطلاحي يعني الشعور بالحاجة إلى الأكل.",
-      "ejemplo": "أنا جائع."
+      "termino": "وقت",
+      "explicacion": "تعبير بيُشير إنه الوقت المناسب علشان تعمل حاجة.",
+      "ejemplo": "وقت الأكل."
     },
     {
-      "termino": "يَتَذَكَّر دائِماً",
-      "explicacion": "تعبير يؤكد أن التجربة ستكون لا تُنسى.",
-      "ejemplo": "إنها تجربة ستتذكرها دائماً."
+      "termino": "جوعان",
+      "explicacion": "تعبير معناه تحسّ إنك محتاج تأكل.",
+      "ejemplo": "أنا جوعان."
     }
   ],
   "funciones_comunicativas": [
     {
-      "termino": "وصف الأماكن والأشياء",
-      "explicacion": "وظيفة لإعطاء تفاصيل عن الخصائص الفيزيائية والصفات لمكان أو شيء.",
-      "ejemplo": "الجدران عالية جداً وقوية. الحجارة كبيرة ومتقاربة جداً."
+      "termino": "وصف",
+      "explicacion": "وظيفة علشان تفصّل صفات ناس، أماكن، حاجات أو مواقف.",
+      "ejemplo": "الحوائط عالية جدًا وقوية. الحجارة كبيرة وملتصقة مع بعض جدًا."
     },
     {
-      "termino": "سرد التجارب الشخصية في الماضي والحاضر",
-      "explicacion": "وظيفة لرواية وقائع أو تجارب شخصية في أزمنة فعل مختلفة.",
-      "ejemplo": "اليوم أنا في مكان خاص جداً... منذ سنوات عديدة، كان هذا المكان العاصمة..."
+      "termino": "سرد تجارب",
+      "explicacion": "وظيفة علشان تحكي أحداث أو خبرات شخصية بترتيب زمني.",
+      "ejemplo": "النهارده أنا في مكان مميز جدًا. أنا في كوسكو، بيرو. أنا بمشي في شوارع الحجر."
     },
     {
-      "termino": "التعبير عن الرغبات والنوايا المستقبلية",
-      "explicacion": "وظيفة للتعبير عن الخطط أو الرغبات أو ما يرغب المرء في فعله.",
-      "ejemplo": "أريد أن أذهب غداً في الصباح. أحتاج إلى ركوب قطار مبكر جداً."
+      "termino": "توصية",
+      "explicacion": "وظيفة علشان تقترح أو تنصح شخص تاني بعمل حاجة.",
+      "ejemplo": "لو إنت عايز تتعلم تاريخ وتشوف مناظر جميلة، لازم تزور المكان ده."
     }
   ],
   "palabras_clave": [
     "كوسكو",
-    "بيرو",
     "إنكا",
     "شمس",
     "حجر",
-    "ساحة الأسلحة",
+    "ميدان الأسلحة",
     "سياح",
     "ألبكة",
-    "كوريكانشا",
-    "معبد",
-    "ذهب",
+    "كوريكانتشا",
+    "دهب",
     "متحف",
-    "مهندسون",
-    "مزارعون",
+    "مهندسين",
+    "جبال",
     "ماتشو بيتشو",
     "قطار",
     "أوروبامبا",
-    "باتشاماما",
+    "باشاماما",
     "أرض",
-    "شاي الكوكا"
+    "أكل",
+    "شاي",
+    "كوكا"
   ],
   "narrativa": "La Ciudad del Sol\nHola, mi nombre es Mateo. Hoy estoy en un lugar muy especial. Estoy en Cusco, Perú. Esta es una ciudad muy antigua y muy bonita. Hace muchos años, este lugar era la capital del Imperio Inca. El Imperio Inca fue muy grande y muy importante en la historia de América del Sur.\nHoy el clima es perfecto. El sol brilla mucho y el cielo es azul. Yo camino por las calles de piedra. Las paredes son muy altas y fuertes. Las piedras son grandes y están muy juntas. Es increíble porque los incas no usaban cemento. Todo es perfecto. Yo toco una piedra con mi mano. Está fría, pero es muy lisa.\nEn el centro de la ciudad está la Plaza de Armas. Hay muchas personas aquí. Hay turistas de muchos países: Japón, China, Estados Unidos y Francia. También hay personas locales. Ellos usan ropa con muchos colores. La ropa es de lana de alpaca. La alpaca es un animal muy común en las montañas. Es un animal suave y tranquilo.\nYo busco un edificio muy famoso. El edificio se llama Coricancha. En el pasado, este lugar era el Templo del Sol. Para los incas, el sol era un dios. El nombre del dios era Inti. Los incas pensaban que el sol daba vida a las plantas y a las personas. Por eso, el Templo del Sol tenía mucho oro. El oro brilla como el sol.\nAhora, yo entro al museo. Veo objetos de oro y plata. También veo cerámicas con dibujos de animales. Aprendo que los incas eran excelentes ingenieros. Ellos construyeron caminos muy largos en las montañas. También eran buenos agricultores. Ellos cultivaban papas y maíz en terrazas de piedra.\nCerca de Cusco está Machu Picchu. Es una ciudad en las nubes. Yo quiero ir mañana por la mañana. Necesito tomar un tren muy temprano. El viaje en tren es largo, pero el paisaje es hermoso. Hay muchos árboles verdes y un río grande. El río se llama Urubamba.\nEstoy feliz de estar aquí. La historia es muy interesante. Me gusta aprender palabras nuevas. Por ejemplo, aprendo la palabra \"Pachamama\". Significa \"Madre Tierra\". Para las personas aquí, la tierra es sagrada. Debemos cuidar la naturaleza y las montañas.\nEs hora de comer. Tengo hambre. En Cusco la comida es deliciosa. Voy a un restaurante pequeño. Quiero comer una sopa caliente y beber un té de coca. El té de coca es bueno para caminar en las montañas porque la ciudad está muy alta.\nCusco es una ciudad mágica. Tiene mucha cultura y mucha energía. Si tú quieres aprender historia y ver paisajes bonitos, debes visitar este lugar. Es una experiencia que vas a recordar siempre. Mañana mi aventura continúa en las montañas."
 }
